@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /papalanc/Recipies/
+Allow: /papalanc/Recipies/_Dessert.pdf
+Allow: /papalanc/Recipies/_Cocktails_Final.pdf
 Host: greycooks.com
 
 Sitemap: https://greycooks.com/sitemap.xml
